@@ -1,0 +1,13 @@
+<ul>
+  @for (characterItem of characterList(); track $index) {
+    <li>
+      <!-- [name] permet de dire que le truc à sa droite est la valeur d''une variable -->
+      <app-character-card
+        [id]="characterItem.id"
+        [name]="characterItem.name"
+        [house]="characterItem.house"
+        [species]="characterItem.species"
+      />
+    </li>
+  }
+</ul>
